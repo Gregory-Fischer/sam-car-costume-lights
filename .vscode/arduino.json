@@ -1,0 +1,5 @@
+{
+    "sketch": "sam-car-costume-lights.ino",
+    "port": "COM3",
+    "board": "arduino:avr:uno"
+}
